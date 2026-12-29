@@ -86,6 +86,10 @@ Image processing runs **in your browser**. There is no image-upload endpoint. Fa
 
 Index: [docs/README.md](docs/README.md)
 
+### For contributors using AI coding agents
+
+[Ponytail](https://github.com/DietrichGebert/ponytail) is a set of third-party Claude Code skills that steer AI coding agents towards the smallest complete change. It is contributor tooling, not part of the product. Commands: `/ponytail`, `/ponytail-review`, and `/ponytail-audit`. Source and licence: [notice](.claude/skills/PONYTAIL-NOTICE.md).
+
 ---
 
 ## Links
